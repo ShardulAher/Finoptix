@@ -54,5 +54,5 @@ It automatically:
 
 ---
 
-## 📂 Project Structure
+
 
